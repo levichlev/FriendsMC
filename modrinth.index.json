@@ -1,0 +1,111 @@
+{
+  "formatVersion": 1,
+  "game": "minecraft",
+  "versionId": "1.1.0",
+  "name": "FriendsMC client (26.3)",
+  "summary": "Xaero's Minimap, Xaero's World Map, Server Waypoint, WTHIT and Nemo's Inventory Sorting, plus Fabric API, for the friends server.",
+  "files": [
+    {
+      "path": "mods/fabric-api-0.168.0+26.3.jar",
+      "hashes": {
+        "sha1": "fcbba93cdddf717dcd35238370f1798ebb7dae46",
+        "sha512": "5637dc2caeb6b1c397340f8066b4ec3db442ba1b1a4801a10a8f76e9466b2fd7bae0da856fd7cc38d1f32d0b40d530e3e5b18395e4eb26f9f54c86089e771e21"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/P7dR8mSH/versions/MkVuWdxf/fabric-api-0.168.0%2B26.3.jar"
+      ]
+    },
+    {
+      "path": "mods/xaeroworldmap-fabric-26.3-1.47.2.jar",
+      "hashes": {
+        "sha1": "1282302b6c92050cfab7c1db45cf3d92d9a331c5",
+        "sha512": "cac3c0fb3121ddebc7f073571dcbce5f1811ca001ea94ef03c1da667e8a3413144f570c4b593f632358eff98fa138631ed7907fd1bd5da7d43c037ea782125fb"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/NcUtCpym/versions/VM8lNSSM/xaeroworldmap-fabric-26.3-1.47.2.jar"
+      ]
+    },
+    {
+      "path": "mods/xaerominimap-fabric-26.3-26.6.2.jar",
+      "hashes": {
+        "sha1": "9b44e5718f9258ed32283a391e19a1d46464188a",
+        "sha512": "edf57b80cfe0e0fe229728a6babc3b25c364c07a0406bcdb3a21f73fc225b98954c68ff456c7b1af3182c48512f29d47238ddc501dbfd5eaca0a4609fddcc280"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/1bokaNcj/versions/MfxfgXaO/xaerominimap-fabric-26.3-26.6.2.jar"
+      ]
+    },
+    {
+      "path": "mods/server_waypoint-4.1.0-fabric-mc26.3.jar",
+      "hashes": {
+        "sha1": "05a4852fd3b232b661488a497e0f235ef7a2b412",
+        "sha512": "7d76f1c0b75dfbea596a1d519ee1601c9472d23684e50994ed3f33ccfef62d745f382a18058c3ca5f968746a8dbe9a41bf19d3ed958b51c943579526aa284809"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/UyBaYBa7/versions/3jqEezfq/server_waypoint-4.1.0-fabric-mc26.3.jar"
+      ]
+    },
+    {
+      "path": "mods/wthit-26.3-fabric-21.1.0.jar",
+      "hashes": {
+        "sha1": "5cf371f2491aa1aa6accfcf24fd309729788e667",
+        "sha512": "2369ebf86d23735f4ea5a85a2170a4f8729ddd296bbabb0ced9193b2b2fdb876666adb5d29d6b856092d35d1610f1bc3614a26faed981bb6c53532621a7b175d"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/6AQIaxuO/versions/egNmrjRn/wthit-26.3-fabric-21.1.0.jar"
+      ]
+    },
+    {
+      "path": "mods/badpackets-fabric-0.12.3.jar",
+      "hashes": {
+        "sha1": "0275e9842f60e844e3f6d845fa17f0b2034ef7aa",
+        "sha512": "b838a763c04cee043a3d0844186fa27e6c67dd1b7e4f9bdcdb7d32823784056c357813ef3351e1436faf703ac3b2abb007b34e80b86b44accd50d18828bdd339"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/ftdbN0KK/versions/1Gg68vyY/badpackets-fabric-0.12.3.jar"
+      ]
+    },
+    {
+      "path": "mods/nemos-inventory-sorting-Fabric-26.3-1.22.3.jar",
+      "hashes": {
+        "sha1": "25edd094b4193dbebc078d1eca721b8ba8444787",
+        "sha512": "2b12b459233bb0d2ac047babf319e90ec61be145f96ea9e676ed43b1f4c1fc5b46136953bdc12a5e0f036951c31211cb87961d3820e59aa2350e554ed165160f"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/JHgf35QL/versions/ph7GBfUN/nemos-inventory-sorting-Fabric-26.3-1.22.3.jar"
+      ]
+    }
+  ],
+  "dependencies": {
+    "minecraft": "26.3",
+    "fabric-loader": "0.20.1"
+  }
+}

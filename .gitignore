@@ -1,0 +1,5 @@
+# Собирается из modrinth.index.json командой python3 build.py
+/*.mrpack
+
+# Прежние версии пака
+/archive/
